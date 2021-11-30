@@ -39,7 +39,6 @@ This assumes events are at the center of the modern enterprise. Application modu
 If we extend this decoupling concept further, we can visualize that we can use "events" for inter-function communication.
 
 This is the concept of an in-memory event loop that is part of modern programming languages like JavaScript, Node.js and Python.
-
 ![image.png](images/event-loop.png)
 
 Java, the most popular programming language for the enterprises, does not have a built-in event loop system. However, there are open sources packages that provide this functionality. e.g. The Akka actor framework in 2009 and the Eclipse Vertx framework in 2013.
