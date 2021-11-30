@@ -1,1 +1,1 @@
-Welcome to the mercury wiki!
+Welcome to the mercury project
