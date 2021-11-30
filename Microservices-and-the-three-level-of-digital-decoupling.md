@@ -1,6 +1,6 @@
 # The evolution of microservices
 
-The microservices industry has evolved a lot since its architectural concept was introduced in 2014. Microservices architecture pattern was used to describe light weight application service with single responsibility with clear domain demarcation and data encapsulation, often consumed with REST APIs.
+The microservices industry has evolved a lot since its architectural concept was introduced in 2014. Microservices architecture pattern was used to describe light weight application service with single responsibility, clear domain demarcation and data encapsulation, often consumed with REST APIs.
 
 This architectural pattern addresses the inherent limitations of monolithic legacy applications without clear domain separation. There are many attempts to modernize legacy application with software layering techniques like model-view-controller and inversion of controls. However, legacy applications grow in complexity and size because it is a single application. It assumes reliable infrastructure, vertical scaling and active-passive designs that are no longer relevant in modern cloud deployment.
 
