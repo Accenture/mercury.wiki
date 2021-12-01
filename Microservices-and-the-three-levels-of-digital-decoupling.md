@@ -60,7 +60,7 @@ Much like legacy backend systems, single page UI applications can grow into mono
 
 We advocate a micro-frontend architectural pattern where a single UI application can be broken into smaller UI modules that run in different memory spaces in the browser and work together as a single UI application.
 
-We may leverage the "broadcast channel" API in modern browsers (Edge, Chrome and Firefox) as the inter-UI communication channel.
+It may leverage the "broadcast channel" API in modern browsers (Edge, Chrome and Firefox) as the inter-UI communication channel.
 
 # Micro-deployment
 
