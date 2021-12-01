@@ -14,7 +14,7 @@ A typical remediation is to connect the microservices applications together with
 
 Event stream system is usually used for inter-domain communication. For example, for integration between legacy system and newly developed microservices that extend the legacy functionality.
 
-![image.png](images/level-1-decoupling.png)
+![image.png](images/level-1-decoupling-1.png)
 
 # Second level of digital decoupling
 
