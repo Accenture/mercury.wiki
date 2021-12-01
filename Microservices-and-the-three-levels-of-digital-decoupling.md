@@ -39,7 +39,6 @@ This assumes events are at the center of the modern enterprise. Application modu
 If we extend this decoupling concept further, we can visualize that we can use "events" for inter-function communication.
 
 This is the concept of an in-memory event loop that is part of modern programming languages like JavaScript, Node.js and Python.
-
 ![image.png](images/event-loop.png)
 
 Java, the most popular programming language for the enterprises, does not have a built-in event loop system. However, there are open sources packages that provide this functionality. e.g. The Akka actor framework in 2009 and the Eclipse Vertx framework in 2013.
@@ -49,9 +48,9 @@ Java, the most popular programming language for the enterprises, does not have a
 These 3 levels of digital decoupling, when used together, lay the ground for a powerful event-driven microservices architecture that would address the most demanding business use cases.
 
 To summarize,
-Level 1 - inter-domain communication
-Level 2 - inter-service communication
-Level 3 - inter-function communication within a service
+- Level 1 - inter-domain communication
+- Level 2 - inter-service communication
+- Level 3 - inter-function communication within a service
 
 An ideal event-driven microservices framework should permit flexible application design without forcing designers and developers to go one extreme or the other. It should be adaptive so that it can evolve with the industry without much technical debts. Agile methodology means we can constantly adjust to changing business requirements.
 
