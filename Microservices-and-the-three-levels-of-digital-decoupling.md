@@ -14,13 +14,13 @@ A typical remediation is to connect the microservices applications together with
 
 Event stream system is usually used for inter-domain communication. For example, for integration between legacy system and newly developed microservices that extend the legacy functionality.
 
-![image.png](images/level-1-decoupling-1.png)
+![level-1-decoupling.png](images/level-1-decoupling-1.png)
 
 # Second level of digital decoupling
 
 Using an event stream system as a conduit between microservices creates a second level of digital decoupling.
 
-![image.png](images/event-brokers.png)
+![event-brokers.png](images/event-brokers.png)
 
 Microservices are loosely connected with each other not by HTTP connections but by events.
 
@@ -32,14 +32,14 @@ Event-driven microservices architecture allows us to directly map Domain Driven 
 
 This assumes events are at the center of the modern enterprise. Application module has single responsibility. There are clear domain demarcation. Data in different domains and subdomains can be encapsulated in different services. Business logic is detached from platform and infrastructure. User facing channels are decoupled from services. Event-driven microservices are cloud native. They assume platform, infrastructure and applications can fail gracefully with minimal service interruptions.
 
-![image.png](images/event-driven-microservices.png)
+![event-driven-microservices.png](images/event-driven-microservices.png)
 
 # Third level of digital decoupling
 
 If we extend this decoupling concept further, we can visualize that we can use "events" for inter-function communication.
 
 This is the concept of an in-memory event loop that is part of modern programming languages like JavaScript, Node.js and Python.
-![image.png](images/event-loop.png)
+![event-loop.png](images/event-loop.png)
 
 Java, the most popular programming language for the enterprises, does not have a built-in event loop system. However, there are open sources packages that provide this functionality. e.g. The Akka actor framework in 2009 and the Eclipse Vertx framework in 2013.
 

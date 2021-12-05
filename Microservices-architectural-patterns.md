@@ -10,6 +10,8 @@ The microservices industry has converged into the following:
 
 Service mesh alleviates the limitation of classic microservices by enabling centralized control of REST endpoint routing.
 
+![service-mesh.png](images/service-mesh.png)
+
 Service mesh eliminates traditional REST service discovery. REST routing is centrally administered at the "control pane" that in turn coordinates with each network proxy deployed side-by-side with the individual microservices application.
 
 The microservices application can communicate using REST protocol and the requests are transported by a light weight network proxy that converts the HTTP requests into gRPC calls.
@@ -19,6 +21,8 @@ An example of service mesh is ISTIO (https://istio.io/)
 # Event-driven microservices
 
 Microservices can also use an event stream system as the inter-service communication channel.
+
+![mercury.png](images/mercury.png)
 
 In this case, we are using the event stream system (e.g. Kafka, Event Hubs, etc.) as the service mesh.
 
@@ -35,6 +39,8 @@ A reference implementation of event-driven microservices is available in https:/
 # Function as a service
 
 "Function as a service" was pioneered by Amazon Web Services in 2014. It is now supported in Microsoft Azure, Google Cloud services and other operators.
+
+![function-as-a-service.png](images/function-as-a-service.png)
 
 Function as a service is achieved by instantaneously spinning up a transient application container when an event is triggered by an API gateway or other input source.
 
