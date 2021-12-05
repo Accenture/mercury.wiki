@@ -54,6 +54,8 @@ The 3 architectural patterns can be used separately or together to address diffe
 
 For example, Mercury can be used with ISTIO where service mesh provides the REST routing and mercury handles the event routing. Any service can trigger an event to execute a "function as service".
 
+![combined-use.png](images/combined-use.png)
+
 # Beyond RPC
 
 Event-driven microservices architecture goes beyond traditional request-response (RPC) design. It can support event patterns like:
