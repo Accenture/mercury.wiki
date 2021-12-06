@@ -58,7 +58,7 @@ For example, Mercury can be used with ISTIO where service mesh provides the REST
 
 # Beyond RPC
 
-Event-driven microservices architecture goes beyond traditional request-response (RPC) design. It can support event patterns like:
+Event-driven microservices architecture goes beyond traditional request-response (RPC) design. It can support RPC and additional event patterns like:
 
 1. drop-n-forget (async)
 2. callback
