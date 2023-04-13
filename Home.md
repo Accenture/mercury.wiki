@@ -1,3 +1,3 @@
 # Welcome
 
-[Table of Contents](contents.md)
+[Table of Contents](https://github.com/Accenture/mercury/wiki/contents)
