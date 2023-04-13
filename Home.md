@@ -2,8 +2,8 @@
 
 Welcome to Mercury, the reference engine for composable applications
 
-[Mercury 3.0 is available](mercury3)
+[Mercury 3.0 is available](2023-4-10)
 
-[Three levels of digital decoupling](three-levels-of-digital-decoupling)
+[Three levels of digital decoupling](2022-12)
 
-[Function execution strategies](function-execution-strategies)
+[Function execution strategies](2023-03)
